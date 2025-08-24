@@ -1,0 +1,346 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Arimo", sans-serif;
+}
+
+body{
+    background-color: rgb(233, 113, 48);
+    color: rgb(255, 255, 255);
+}
+
+h1{
+    font-family: "Playwrite AU QLD", cursive;
+}
+header{
+    width: 100%;
+    height: 120px;
+    background-color: rgb(83, 28, 0);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header i{
+    margin-right: 20px;
+    font-size: xx-large;
+}
+
+header img{
+    width: 120px;
+    border: 2px ridge;
+    border-radius: 50%;
+    margin-left:30px;
+}
+.row{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+}
+.row img{
+    border-radius: 30px;
+}
+
+/* button */
+/* From Uiverse.io by adamgiebl */ 
+button {
+  font-size: 18px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  display: inline-block;
+  text-align: center;
+  font-weight: bold;
+  padding: 0.7em 2em;
+  border: 3px solid #FF0072;
+  border-radius: 2px;
+  position: relative;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.1);
+  color: #FF0072;
+  text-decoration: none;
+  transition: 0.3s ease all;
+  z-index: 1;
+}
+
+button:before {
+  transition: 0.5s all ease;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  right: 50%;
+  bottom: 0;
+  opacity: 0;
+  content: '';
+  background-color: #FF0072;
+  z-index: -1;
+}
+
+button:hover, button:focus {
+  color: white;
+}
+
+button:hover:before, button:focus:before {
+  transition: 0.5s all ease;
+  left: 0;
+  right: 0;
+  opacity: 1;
+}
+
+button:active {
+  transform: scale(0.9);
+}
+.col img{
+  border-radius: 50%;
+    width: 500px;
+    height: 400px;
+}
+
+#hover:hover{
+    transform: rotate(360deg);
+    transition: all ease-in-out 2s;
+}
+
+footer {
+  background-color: #3b1f0d;
+  color: blanchedalmond;
+  padding: 40px 20px 20px;
+  font-size: 1rem;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  max-width: 1500px;
+  margin: auto;
+  padding-bottom: 30px;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 250px;
+  margin: 10px 20px;
+}
+
+.footer-col h2,
+.footer-col h3 {
+  color: cornsilk;
+  margin-bottom: 15px;
+}
+
+.footer-col p,
+.footer-col a {
+  color: blanchedalmond;
+  margin-bottom: 10px;
+  line-height: 1.5;
+  text-decoration: none;
+  display: block;
+}
+
+.footer-col a:hover {
+  color: cornsilk;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col li {
+  margin-bottom: 8px;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 15px;
+  font-size: 0.85rem;
+}
+
+.head1 {
+  background-color: rgb(138, 0, 0);
+  text-align: center;
+  margin: 0;         /* remove default margin */
+  padding: 20px 0;    /* vertical padding instead */
+  font-size: 2em;
+}
+
+.row1{
+  background-color: rgb(138, 0, 0);
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+}
+.row1 img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;       /* prevents image distortion */
+  border-radius: 50%;      /* keeps circular shape */
+  border: 3px solid white; /* optional: adds nice visual border */
+  transform-style: preserve-3d;
+  transform: scale(1);
+  transition: transform  0.8s;
+}
+
+.row1 img:hover{
+  transform: scale(1.1);
+}
+
+.snack-gallery {
+  background-color: rgb(111, 45, 1);
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.gallery-container {
+  display: flex;
+  flex-wrap: wrap;               /* Allows wrapping to next line */
+  justify-content: center;       /* Center-aligns the rows */
+  gap: 20px;                     /* Space between cards */
+}
+
+.gallery-box {
+  display: flex;
+  align-items: center;
+  background-color: blanchedalmond;
+  border-radius: 15px;
+  padding: 10px;
+  width: 30%;                    /* 3 items per row (roughly) */
+  min-width: 200px;              /* Prevents shrinking too much on small screens */
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.gallery-box img {
+  width: 180px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-left: 100px;  /* moves image 100px to the right */
+}
+
+
+.label {
+  font-weight: bold;
+  margin-right: 80px;
+  color: rgb(60, 30, 0);
+  width: 150px;
+}
+
+
+.gallery-box:hover {
+  transform: scale(1.05); /* Slight zoom effect */
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5); /* Stronger shadow on hover */
+  
+}
+
+.gallery-box.box1:hover {
+  transform: rotate(2deg) scale(1.05);
+}
+
+.gallery-box.box2:hover {
+  transform: translateY(-10px) scale(1.05);
+}
+
+.gallery-box.box3:hover {
+  transform: rotate(-2deg) scale(1.05);
+}
+
+.gallery-box.box4:hover {
+  transform: scale(1.1) rotateX(5deg);
+}
+
+.gallery-box.box5:hover {
+  transform: scale(1.05) translateX(10px);
+}
+
+.gallery-box.box6:hover {
+  transform: scale(1.1) rotateY(5deg);
+}
+
+
+
+.info-section {
+  background-color: #fff5e6;
+  padding: 60px 20px;
+}
+
+.info-box {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap; /* makes it responsive on small screens */
+}
+
+.info-text {
+  flex: 1;
+  min-width: 250px;
+}
+
+.info-text h2 {
+  font-size: 2em;
+  color: rgb(83, 28, 0);
+  margin-bottom: 20px;
+}
+
+.info-text p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: rgb(60, 30, 0);
+}
+
+.info-image {
+  flex-basis: 30%;
+  min-width: 250px;
+}
+
+.info-image img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.shop-btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  background-color: rgb(111, 45, 1);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.shop-btn:hover {
+  background-color: rgb(138, 0, 0);
+  transform: scale(1.05);
+}
+
+@keyframes squareMove {
+  0%   { background: red;   left: 0px;   top: 0px; }
+  25%  { background: yellow;left: 50px; top: 0px; }
+  50%  { background: blue;  left: 50px; top: 50px; }
+  75%  { background: green; left: 0px;   top: 50px; }
+  100% { background: red;   left: 0px;   top: 0px; }
+}
+
+.animate-btn {
+  position: relative;
+  padding: 12px 24px;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  animation: squareMove 4s infinite;
+}
